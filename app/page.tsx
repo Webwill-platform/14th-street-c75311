@@ -7,14 +7,14 @@ import ContactSection from "@/components/ContactSection";
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <HeroSection heading="Welcome to Savory & Sage" />
+      <HeroSection heading="Welcome to Sip & Love" />
       <AboutSection />
       <MenuSection />
       <GallerySection />
       <ContactSection />
       
       <footer className="py-8 bg-slate-900 border-t border-slate-800 text-center text-slate-500 text-sm">
-        <p>&copy; {new Date().getFullYear()} Savory & Sage. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Sip & Love. All rights reserved.</p>
       </footer>
     </main>
   );
